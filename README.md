@@ -1,5 +1,10 @@
-# STOCK-PORTFOLIO-TRACKER
 # 📈 Stock Portfolio Tracker
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB-undefined?style=for-the-badge" alt="Language-Python-3776AB">
+  <img src="https://img.shields.io/badge/Interface-CLI-536878-undefined?style=for-the-badge" alt="Interface-CLI-536878">
+  <img src="https://img.shields.io/badge/Project-Finance-2A9D8F-undefined?style=for-the-badge" alt="Project-Finance-2A9D8F">
+</p>
 
 A simple Python-based stock tracking application that helps users monitor their investments by calculating the total value of owned shares across multiple stocks.
 
